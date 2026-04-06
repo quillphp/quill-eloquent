@@ -1,0 +1,44 @@
+{
+    "name": "quillphp/eloquent",
+    "description": "Tested, worker-safe Eloquent ORM integration for the Quill PHP framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "quill",
+        "php",
+        "orm",
+        "eloquent",
+        "database",
+        "mysql",
+        "postgres",
+        "sqlite"
+    ],
+    "homepage": "https://quillphp.com",
+    "authors": [
+        {
+            "name": "QuillPHP Team",
+            "email": "hello@quillphp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^11.0",
+        "illuminate/events": "^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quill\\Eloquent\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Quill\\": "../../quill/src/",
+            "Quill\\Container\\": "../quill-container/src/",
+            "Quill\\Cache\\": "../quill-cache/src/",
+            "Quill\\Eloquent\\Tests\\": "tests/"
+        }
+    }
+}
